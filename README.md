@@ -15,11 +15,14 @@ The review output is written for non-engineers. No `specificity`, `selector`, `M
 
 ## Install
 
-Clone into your Claude Code skills directory:
+Clone into your Claude Code skills directory. **Pinning to a tagged release is recommended** so you only update when you choose to:
 
 ```bash
-git clone https://github.com/RexYen/edm-review.git ~/.claude/skills/edm-review
+# Recommended — pinned to a release
+git clone --branch v1.1 --depth 1 https://github.com/RexYen/edm-review.git ~/.claude/skills/edm-review
 ```
+
+If you'd rather track `main` and `git pull` for updates, drop the `--branch` and `--depth` flags. Note that anything on `main` ends up auto-loaded into Claude's context the next time the skill triggers, so pinning gives you a chance to review changes first.
 
 ## Use
 
