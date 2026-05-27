@@ -1,8 +1,8 @@
 ---
 name: edm-review
-description: Review transactional EDM (email marketing/notification) HTML templates against a team's brand and engineering standards. Use this skill whenever the user shares EDM/email HTML and asks for review, QA, or feedback — including phrases like "幫我看一下這個 edm", "review 這個 email template", "這個信件模板有沒有問題", "幫我檢查 edm", "看一下這個 Mailgun template", "這個信寄出去會不會壞掉". Also trigger when the user pastes raw email HTML without explicit instructions, or refers to a transactional template by name. This skill enforces hard-won rules from production debugging: Gmail SVG limitations and `<style>` all-or-nothing stripping, dark mode forcing, CTA specificity battles against UA defaults, Outlook (Word engine) border-radius quirks, and New Outlook (Chromium) post-processing quirks. Default tech stack assumed: Mailgun, Iconify Lucide CDN, Branch deeplinks. DO NOT use for general HTML review, web pages, or non-email templates.
-version: 1.1
-last-validated: 2026-05-26
+description: Review transactional EDM (email marketing/notification) HTML templates against a team's brand and engineering standards. Use this skill whenever the user shares EDM/email HTML and asks for review, QA, or feedback — including phrases like "幫我看一下這個 edm", "review 這個 email template", "這個信件模板有沒有問題", "幫我檢查 edm", "看一下這個 Mailgun template", "這個信寄出去會不會壞掉". Also trigger when the user pastes raw email HTML without explicit instructions, or refers to a transactional template by name. This skill enforces hard-won rules from production debugging — Gmail SVG limitations and `<style>` all-or-nothing stripping, dark mode forcing, CTA specificity battles against UA defaults, Outlook (Word engine) border-radius quirks, and New Outlook (Chromium) post-processing quirks. Default tech stack assumed — Mailgun, Iconify Lucide CDN, Branch deeplinks. DO NOT use for general HTML review, web pages, or non-email templates.
+version: "1.1"
+last-validated: "2026-05-26"
 ---
 
 # EDM Review
